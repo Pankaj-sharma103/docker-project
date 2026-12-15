@@ -28,7 +28,7 @@ services:
     volumes:
       - /var/lib/insaurance
   loans:
-    image: pankajsharma72/loans-image:latest
+    image: pankajsharma72/loan-image:latest
     container_name: loans-cont
     ports:
       - "84:80"
